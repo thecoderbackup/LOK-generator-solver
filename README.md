@@ -21,92 +21,139 @@ Remember that if you transform the entire board and have pending sacrifices, it 
 # Generated Puzzle
 
 ```
-L O K L K
-L K # O L
-O O K O O
-K L J K K
-K K K O L
+K O L K O L
+K K L O K K
+K O O J L O
+L L O K O L
+O L K K K K
+K K O K L L
 ```
 
 # Solution
 
 ```
-L O K L K
-L K # O L
-O O K O O
-K L J K K
-K K K O L
+K O L K O L
+K K L O K K
+K O O J L O
+L L O K O L
+O L K K K K
+K K O K L L
 ```
 
 ## Move
 
-Start: (1, 1), End: (3, 1), Sacrifice: (3, 2)
+Start: (2, 4), End: (4, 4), Sacrifice: (2, 3)
 
 ```
-L O K L K
-L # # O L
-O # K O O
-K # # K K
-K K K O L
-```
-
-## Move
-
-Start: (0, 0), End: (0, 2), Sacrifice: (2, 2)
-
-```
-# # # L K
-L # # O L
-O # # O O
-K # # K K
-K K K O L
+K O L K O L
+K K L O K K
+K O O # # O
+L L O K # L
+O L K K # K
+K K O K L L
 ```
 
 ## Move
 
-Start: (1, 0), End: (3, 0), Sacrifice: (1, 3)
+Start: (3, 1), End: (3, 3), Sacrifice: (2, 0)
 
 ```
-# # # L K
-# # # # L
-# # # O O
-# # # K K
-K K K O L
-```
-
-## Move
-
-Start: (4, 2), End: (4, 4), Sacrifice: (4, 1)
-
-```
-# # # L K
-# # # # L
-# # # O O
-# # # K K
-K # # # #
+K O L K O L
+K K L O K K
+# O O # # O
+L # # # # L
+O L K K # K
+K K O K L L
 ```
 
 ## Move
 
-Start: (1, 4), End: (3, 4), Sacrifice: (0, 4)
+Start: (1, 1), End: (4, 1), Sacrifice: (5, 3)
 
 ```
-# # # L #
-# # # # #
-# # # O #
-# # # K #
-K # # # #
+K O L K O L
+K # L O K K
+# # O # # O
+L # # # # L
+O # K K # K
+K K O # L L
 ```
 
 ## Move
 
-Start: (0, 3), End: (3, 3), Sacrifice: (4, 0)
+Start: (0, 3), End: (0, 5), Sacrifice: (2, 2)
 
 ```
-# # # # #
-# # # # #
-# # # # #
-# # # # #
-# # # # #
+K O L # # #
+K # L O K K
+# # # # # O
+L # # # # L
+O # K K # K
+K K O # L L
+```
+
+## Move
+
+Start: (1, 5), End: (3, 5), Sacrifice: (1, 0)
+
+```
+K O L # # #
+# # L O K #
+# # # # # #
+L # # # # #
+O # K K # K
+K K O # L L
+```
+
+## Move
+
+Start: (0, 0), End: (0, 2), Sacrifice: (4, 3)
+
+```
+# # # # # #
+# # L O K #
+# # # # # #
+L # # # # #
+O # K # # K
+K K O # L L
+```
+
+## Move
+
+Start: (3, 0), End: (5, 0), Sacrifice: (4, 5)
+
+```
+# # # # # #
+# # L O K #
+# # # # # #
+# # # # # #
+# # K # # #
+# K O # L L
+```
+
+## Move
+
+Start: (5, 1), End: (5, 4), Sacrifice: (4, 2)
+
+```
+# # # # # #
+# # L O K #
+# # # # # #
+# # # # # #
+# # # # # #
+# # # # # L
+```
+
+## Move
+
+Start: (1, 2), End: (1, 4), Sacrifice: (5, 5)
+
+```
+# # # # # #
+# # # # # #
+# # # # # #
+# # # # # #
+# # # # # #
+# # # # # #
 ```
 
