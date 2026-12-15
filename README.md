@@ -21,139 +21,192 @@ Remember that if you transform the entire board and have pending sacrifices, it 
 # Generated Puzzle
 
 ```
-K O L K O L
-K K L O K K
-K O O J L O
-L L O K O L
-O L K K K K
-K K O K L L
+J L K O L # K
+K O K O L L O
+L O J K J K L
+K O J L J O L
+K O J K L O O
+L O J K L L K
+L O L K L O K
 ```
 
 # Solution
 
 ```
-K O L K O L
-K K L O K K
-K O O J L O
-L L O K O L
-O L K K K K
-K K O K L L
+J L K O L # K
+K O K O L L O
+L O J K J K L
+K O J L J O L
+K O J K L O O
+L O J K L L K
+L O L K L O K
 ```
 
 ## Move
 
-Start: (2, 4), End: (4, 4), Sacrifice: (2, 3)
+Start: (0, 2), End: (0, 4), Sacrifice: (4, 2)
 
 ```
-K O L K O L
-K K L O K K
-K O O # # O
-L L O K # L
-O L K K # K
-K K O K L L
-```
-
-## Move
-
-Start: (3, 1), End: (3, 3), Sacrifice: (2, 0)
-
-```
-K O L K O L
-K K L O K K
-# O O # # O
-L # # # # L
-O L K K # K
-K K O K L L
+J L # # # # K
+K O K O L L O
+L O J K J K L
+K O J L J O L
+K O # K L O O
+L O J K L L K
+L O L K L O K
 ```
 
 ## Move
 
-Start: (1, 1), End: (4, 1), Sacrifice: (5, 3)
+Start: (3, 6), End: (5, 6), Sacrifice: (2, 2)
 
 ```
-K O L K O L
-K # L O K K
-# # O # # O
-L # # # # L
-O # K K # K
-K K O # L L
-```
-
-## Move
-
-Start: (0, 3), End: (0, 5), Sacrifice: (2, 2)
-
-```
-K O L # # #
-K # L O K K
-# # # # # O
-L # # # # L
-O # K K # K
-K K O # L L
+J L # # # # K
+K O K O L L O
+L O # K J K L
+K O J L J O #
+K O # K L O #
+L O J K L L #
+L O L K L O K
 ```
 
 ## Move
 
-Start: (1, 5), End: (3, 5), Sacrifice: (1, 0)
+Start: (0, 6), End: (2, 6), Sacrifice: (4, 5)
 
 ```
-K O L # # #
-# # L O K #
-# # # # # #
-L # # # # #
-O # K K # K
-K K O # L L
-```
-
-## Move
-
-Start: (0, 0), End: (0, 2), Sacrifice: (4, 3)
-
-```
-# # # # # #
-# # L O K #
-# # # # # #
-L # # # # #
-O # K # # K
-K K O # L L
+J L # # # # #
+K O K O L L #
+L O # K J K #
+K O J L J O #
+K O # K L # #
+L O J K L L #
+L O L K L O K
 ```
 
 ## Move
 
-Start: (3, 0), End: (5, 0), Sacrifice: (4, 5)
+Start: (2, 0), End: (2, 3), Sacrifice: (3, 2)
 
 ```
-# # # # # #
-# # L O K #
-# # # # # #
-# # # # # #
-# # K # # #
-# K O # L L
-```
-
-## Move
-
-Start: (5, 1), End: (5, 4), Sacrifice: (4, 2)
-
-```
-# # # # # #
-# # L O K #
-# # # # # #
-# # # # # #
-# # # # # #
-# # # # # L
+J L # # # # #
+K O K O L L #
+# # # # J K #
+K O # L J O #
+K O # K L # #
+L O J K L L #
+L O L K L O K
 ```
 
 ## Move
 
-Start: (1, 2), End: (1, 4), Sacrifice: (5, 5)
+Start: (6, 4), End: (6, 6), Sacrifice: (3, 4)
 
 ```
-# # # # # #
-# # # # # #
-# # # # # #
-# # # # # #
-# # # # # #
-# # # # # #
+J L # # # # #
+K O K O L L #
+# # # # J K #
+K O # L # O #
+K O # K L # #
+L O J K L L #
+L O L K # # #
+```
+
+## Move
+
+Start: (3, 0), End: (3, 3), Sacrifice: (4, 3)
+
+```
+J L # # # # #
+K O K O L L #
+# # # # J K #
+# # # # # O #
+K O # # L # #
+L O J K L L #
+L O L K # # #
+```
+
+## Move
+
+Start: (2, 5), End: (5, 5), Sacrifice: (5, 2)
+
+```
+J L # # # # #
+K O K O L L #
+# # # # J # #
+# # # # # # #
+K O # # L # #
+L O # K L # #
+L O L K # # #
+```
+
+## Move
+
+Start: (5, 0), End: (5, 3), Sacrifice: (6, 2)
+
+```
+J L # # # # #
+K O K O L L #
+# # # # J # #
+# # # # # # #
+K O # # L # #
+# # # # L # #
+L O # K # # #
+```
+
+## Move
+
+Start: (1, 2), End: (1, 4), Sacrifice: (0, 1)
+
+```
+J # # # # # #
+K O # # # L #
+# # # # J # #
+# # # # # # #
+K O # # L # #
+# # # # L # #
+L O # K # # #
+```
+
+## Move
+
+Start: (1, 0), End: (1, 5), Sacrifice: (5, 4)
+
+```
+J # # # # # #
+# # # # # # #
+# # # # J # #
+# # # # # # #
+K O # # L # #
+# # # # # # #
+L O # K # # #
+```
+
+## Move
+
+Start: (4, 0), End: (4, 4), Sacrifice: (0, 0)
+
+```
+# # # # # # #
+# # # # # # #
+# # # # J # #
+# # # # # # #
+# # # # # # #
+# # # # # # #
+L O # K # # #
+```
+
+## Move
+
+Start: (6, 0), End: (6, 3), Sacrifice: (2, 4)
+
+```
+# # # # # # #
+# # # # # # #
+# # # # # # #
+# # # # # # #
+# # # # # # #
+# # # # # # #
+# # # # # # #
 ```
 
